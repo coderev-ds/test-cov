@@ -6,7 +6,6 @@ function sub(a, b) {
   return a - b
 }
 // some comment
-// some comment
 module.exports = {
   sum,
   sub
